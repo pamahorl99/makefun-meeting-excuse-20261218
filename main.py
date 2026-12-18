@@ -1,4 +1,8 @@
-"""Write the meeting excuse to /output/entry.txt."""
+"""Write the meeting excuse to /output/entry.txt.
+
+One sentence, sixteen words: the shower rehearsal that fooled the brain
+into marking the meeting attended.
+"""
 
 from pathlib import Path
 
